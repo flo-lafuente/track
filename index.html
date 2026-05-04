@@ -8,6 +8,8 @@
 <meta name="apple-mobile-web-app-title" content="Track"/>
 <meta name="theme-color" content="#0F0F10"/>
 <title>Track</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js" defer></script>
 <link rel="manifest" href="manifest.json"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
@@ -1543,7 +1545,12 @@ nav{
 <div class="toast" id="toast"></div>
 </div><!-- /app -->
 
-<script>
+<!-- ═══════════════════════════════════════════════════════════
+   Legacy localStorage code below — disabled.
+   Active code lives in app.js (Supabase-powered).
+   Kept here for reference; can be deleted in next pass.
+   ═══════════════════════════════════════════════════════════ -->
+<script type="text/x-deprecated">
 'use strict';
 
 // ═══════════════════════════════════════════════════════════
